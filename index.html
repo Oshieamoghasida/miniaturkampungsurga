@@ -1,0 +1,1186 @@
+<head>
+  <meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+
+  
+  <!-- Title dan Favicon -->
+  <title>Kampung Surga - Harmoni Alam & Digital</title>
+  <link rel="icon" type="image/png" href="img/logos/logo-mks.png">
+
+  <!-- Meta Description -->
+  <meta name="description" content="Kampung Surga adalah ruang edukasi dan wisata berbasis alam, teknologi, dan budaya.">
+
+  <!-- Open Graph Meta (Facebook, WhatsApp, dll) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kampungsurga.my.id/">
+  <meta property="og:title" content="Kampung Surga - Harmoni Alam & Digital">
+  <meta property="og:description" content="Kampung Surga menyatukan alam, digital, dan edukasi dalam satu desa inspiratif.">
+  <meta property="og:image" content="https://kampungsurga.my.id/img/thumbnail.jpg">
+
+  <!-- Twitter Card Meta -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kampung Surga - Harmoni Alam & Digital">
+  <meta name="twitter:description" content="Ruang edukasi, wisata, dan pemberdayaan desa yang inspiratif.">
+  <meta name="twitter:image" content="https://kampungsurga.my.id/img/thumbnail.jpg">
+
+  <!-- CSS & Library -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- JavaScript Libraries -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+
+  <!-- Animasi Custom -->
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-fadeIn {
+      animation: fadeIn 1s ease-out both;
+    }
+  </style>
+  
+  <style>
+  nav ul li a {
+    color: white;
+    padding-bottom: 5px;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  nav ul li a.menu-berita-active {
+    border-bottom: 2px solid #FACC15; /* kuning */
+    font-weight: 700;
+    color: #FACC15;
+  }
+  nav ul li a:hover {
+    color: #FACC15;
+  }
+</style>
+
+
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full bg-blue-800 shadow-md z-50">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+
+    <!-- Logo dua -->
+    <a href="#page-top" class="flex items-center space-x-3">
+      <img src="img/logos/logo-mks.png" alt="Logo MKS" class="h-8 md:h-10">
+      <img src="img/logos/logoooooooo.png" alt="Logo Kampung Surga" class="h-8 md:h-10">
+    </a>
+
+    <!-- Menu Desktop -->
+    <ul class="hidden md:flex space-x-6 font-medium text-white">
+      <li><a href="landing-page.html" class="hover:text-yellow-400 transition">Home</a></li>
+      <li><a href="berita.html" class="hover:text-yellow-400 transition">Berita</a></li>
+      <li><a href="outbound.html" class="hover:text-yellow-400 transition">Outbound</a></li>
+      <li><a href="penginapan.html" class="hover:text-yellow-400 transition">Penginapan</a></li>
+      <li><a href="program.html" class="hover:text-yellow-400 transition">Paket & Harga</a></li>
+      <li><a href="career.html" class="hover:text-yellow-400 transition">Career</a></li>
+      <li><a href="kontak.html" class="hover:text-yellow-400 transition">Kontak</a></li>
+    </ul>
+
+    <!-- Tombol Mobile -->
+    <div class="md:hidden">
+      <button id="menu-toggle" class="text-yellow-300 text-2xl focus:outline-none">☰</button>
+    </div>
+  </div>
+
+  <!-- Menu Mobile -->
+    <ul id="mobile-menu" class="hidden md:hidden flex-col space-y-2 bg-blue-800 px-4 py-4 text-white font-medium">
+      <li><a href="landing-page.html" class="hover:text-yellow-400 transition">Home</a></li>
+      <li><a href="berita.html" class="hover:text-yellow-400 transition">Berita</a></li>
+      <li><a href="outbound.html" class="hover:text-yellow-400 transition">Outbound</a></li>
+      <li><a href="penginapan.html" class="hover:text-yellow-400 transition">Penginapan</a></li>
+      <li><a href="program.html" class="hover:text-yellow-400 transition">Paket & Harga</a></li>
+      <li><a href="career.html" class="hover:text-yellow-400 transition">Career</a></li>
+      <li><a href="kontak.html" class="hover:text-yellow-400 transition">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section Dinamis -->
+<section id="beranda"
+         class="relative h-screen flex items-center justify-center text-center text-white bg-cover bg-center transition-all duration-700"
+         style="background-image: url('img/background.jpg');"
+         data-bg="img/background.jpg">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+  <!-- Konten -->
+  <div class="z-10 px-4 animate-fadeIn">
+    <h1 class="text-4xl md:text-6xl font-extrabold mb-4 drop-shadow-lg">Miniatur <br class="block md:hidden">Kampung Surga</h1>
+    <p class="text-xl md:text-2xl mb-6 drop-shadow-md">Memberikan sarana refreshing yang menyenangkan bagi Anda maupun tim yang mengikuti kegiatan Outbound. Hubungi kami sekarang untuk melakukan reservasi..</p>
+<a href="https://wa.me/6285786122607?text=Halo%20Kampung%20Surga%2C%20saya%20tertarik..." target="_blank"
+   class="bg-green-500 text-white font-semibold px-6 py-2 rounded-full hover:bg-green-600 transition-all duration-200 shadow-md inline-flex items-center space-x-2">
+  
+  <!-- Logo WhatsApp -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M12.04 0C5.39 0 0 5.27 0 11.77c0 2.08.55 4.04 1.59 5.8L0 24l6.44-1.69a12.3 12.3 0 0 0 5.6 1.42c6.66 0 12.04-5.27 12.04-11.77S18.7 0 12.04 0zm0 21.47a10.1 10.1 0 0 1-5.15-1.41l-.37-.22-3.82 1 .99-3.63-.24-.38a9.76 9.76 0 0 1-1.52-5.26c0-5.37 4.42-9.74 9.83-9.74 5.43 0 9.85 4.37 9.85 9.74 0 5.37-4.42 9.74-9.85 9.74zm5.59-7.34c-.3-.15-1.78-.88-2.06-.98-.27-.1-.47-.15-.66.15s-.76.98-.94 1.19c-.17.2-.35.22-.64.07a8.1 8.1 0 0 1-2.38-1.47 8.73 8.73 0 0 1-1.63-2.02c-.17-.29-.02-.45.13-.6.14-.14.3-.35.44-.53.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.66-1.58-.91-2.15-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37s-1.04 1.02-1.04 2.48c0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.1 4.5.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.08-.13-.28-.2-.59-.34z"/>
+  </svg>
+
+  <!-- Teks -->
+  <span>Hubungi Kami</span>
+</a>
+
+
+  </div>
+</section>
+
+<!-- Section Profil -->
+ <section class="page-section" id="profil"></section>
+<section id="profil" class="py-20 bg-green-50">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-blue-600 mb-2">Miniatur Kampung Surga</h2>
+<!-- Section Profil -->
+<section id="profil" class="py-20 bg-green-50">
+  <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-start gap-6">
+
+    <!-- Video (65%) -->
+    <div class="w-full md:w-2/3" data-aos="fade-right" data-aos-duration="1000">
+      <div class="relative w-full" style="padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; box-shadow: 0 0 15px rgba(0,0,0,0.15);">
+        <iframe 
+          src="https://www.youtube.com/embed/YKPmW7Va3_8" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen 
+          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Gambar (35%) -->
+    <div class="w-full md:w-1/3 flex flex-col gap-4" data-aos="fade-left">
+      <img src="img/view.jpg" alt="Pemandangan Kampung Surga"
+           class="rounded-lg shadow-md object-cover w-full h-48" />
+      <img src="img/kolam.jpg" alt="Kolam Kampung Surga"
+           class="rounded-lg shadow-md object-cover w-full h-48" />
+    </div>
+  </div>
+
+  <!-- Kontak Section -->
+  <div class="max-w-6xl mx-auto mt-16 px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center" data-aos="fade-up">
+
+<!-- Alamat -->
+    <div>
+      <div class="text-blue-700 text-3xl mb-2">
+        <i class="fas fa-map-marker-alt"></i>
+      </div>
+      <h3 class="text-lg font-semibold mb-1">Alamat</h3>
+      <p>Jl. Saiman, Kali Kembar, Pakopen, Bandungan, Kabupaten Semarang, Jawa Tengah 50661</p>
+    </div> 
+
+
+
+    <!-- Telepon -->
+    <div>
+      <div class="text-green-600 text-3xl mb-2">
+        <i class="fas fa-phone-alt"></i>
+      </div>
+      <h3 class="text-lg font-semibold mb-1">Telepon</h3>
+      <p>0857-8612-2607</p>
+    </div>
+
+    <!-- WhatsApp -->
+    <div>
+      <div class="text-green-500 text-3xl mb-2">
+        <i class="fab fa-whatsapp"></i>
+      </div>
+      <h3 class="text-lg font-semibold mb-1">WhatsApp</h3>
+      <p>0857-8612-2607</p>
+    </div>
+</div>
+  </div>
+</section>
+
+
+
+
+<!-- Section Program -->
+<section id="program" class="py-20 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-blue-600 mb-6">Program Unggulan</h2>
+    <p class="text-gray-600 mb-12">Berbagai kegiatan inspiratif yang dapat Anda temukan di Kampung Surga.</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+    <!-- Program 1 -->
+  <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">
+    <!-- Slider Gambar -->
+      <div class="swiper gambar-program w-full h-40 rounded overflow-hidden">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="img/program/motivasi.jpg" alt="Training Motivasi 1" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/apiunggun.jpg" alt="Training Motivasi 2" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/senam.jpg" alt="Training Motivasi 3" class="w-full h-40 object-cover">
+        </div>
+      </div>
+  </div>
+
+    <!-- Konten -->
+    <h3 class="text-xl font-semibold mt-4 text-blue-700"> Paket Monik</h3>
+    <p class="text-gray-600 mt-2">Motivasi, Outbound, dan Piknik.</p>
+   <a href="https://wa.me/6285786122607?text=Halo%20Kampung%20Surga%2C%20saya%20tertarik%20dan%20ingin%20bertanya..."
+   target="_blank"
+      class="inline-flex items-center px-4 py-2 mt-4 bg-yellow-400 text-black font-semibold rounded hover:bg-yellow-500 transition duration-300 shadow">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+          alt="WhatsApp" class="w-5 h-5 mr-2" />
+      Hubungi Kami
+    </a>
+  </div>
+
+
+       <!-- Program 2 -->
+  <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">
+    <!-- Slider Gambar -->
+      <div class="swiper gambar-program w-full h-40 rounded overflow-hidden">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="img/program/senam.jpg" alt="Training Motivasi 1" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/motivasi1.jpg" alt="Training Motivasi 2" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/outbound.jpg" alt="Training Motivasi 3" class="w-full h-40 object-cover">
+        </div>
+      </div>
+  </div>
+
+    <!-- Konten -->
+    <h3 class="text-xl font-semibold mt-4 text-blue-700"> Paket Outbound Dewasa</h3>
+    <p class="text-gray-600 mt-2">Pelatihan dan rekreasi alam terbuka untuk dewasa yang bertujuan membangun kerja sama tim.</p>
+  <a href="https://wa.me/6285786122607?text=Halo%20Kampung%20Surga%2C%20saya%20tertarik%20dan%20ingin%20bertanya..."
+   target="_blank"
+      class="inline-flex items-center px-4 py-2 mt-4 bg-yellow-400 text-black font-semibold rounded hover:bg-yellow-500 transition duration-300 shadow">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+          alt="WhatsApp" class="w-5 h-5 mr-2" />
+      Hubungi Kami
+    </a>
+  </div>
+      
+
+        <!-- Program 3 -->
+  <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">
+    <!-- Slider Gambar -->
+      <div class="swiper gambar-program w-full h-40 rounded overflow-hidden">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="img/program/outbound1.jpg" alt="Training Motivasi 1" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/slide.jpg" alt="Training Motivasi 2" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/anak.jpg" alt="Training Motivasi 3" class="w-full h-40 object-cover">
+        </div>
+      </div>
+  </div>
+
+    <!-- Konten -->
+    <h3 class="text-xl font-semibold mt-4 text-blue-700"> Paket Outbound Anak-anak</h3>
+    <p class="text-gray-600 mt-2">Kegiatan luar ruang yang menyenangkan, edukatif, dan aman untuk anak usia PAUD hingga SD.</p>
+  <a href="https://wa.me/6285786122607?text=Halo%20Kampung%20Surga%2C%20saya%20tertarik%20dan%20ingin%20bertanya..."
+   target="_blank"
+      class="inline-flex items-center px-4 py-2 mt-4 bg-yellow-400 text-black font-semibold rounded hover:bg-yellow-500 transition duration-300 shadow">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+          alt="WhatsApp" class="w-5 h-5 mr-2" />
+      Hubungi Kami
+    </a>
+  </div>
+    
+        <!-- Program 4 -->
+  <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">
+    <!-- Slider Gambar -->
+      <div class="swiper gambar-program w-full h-40 rounded overflow-hidden">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="img/program/mahasiswa/mhs1.jpg" alt="Training Motivasi 1" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/mahasiswa/mhs2.jpg" alt="Training Motivasi 2" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/mahasiswa/mhs3.jpg" alt="Training Motivasi 3" class="w-full h-40 object-cover">
+        </div>
+      </div>
+  </div>
+
+    <!-- Konten -->
+    <h3 class="text-xl font-semibold mt-4 text-blue-700"> Paket Mahasiswa</h3>
+    <p class="text-gray-600 mt-2">Kegiatan malam untuk membangun keakraban antar mahasiswa, terutama antar angkatan atau organisasi.</p>
+<a href="https://wa.me/6285786122607?text=Halo%20Kampung%20Surga%2C%20saya%20tertarik%20dan%20ingin%20bertanya..."
+   target="_blank"
+      class="inline-flex items-center px-4 py-2 mt-4 bg-yellow-400 text-black font-semibold rounded hover:bg-yellow-500 transition duration-300 shadow">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+          alt="WhatsApp" class="w-5 h-5 mr-2" />
+      Hubungi Kami
+    </a>
+  </div>
+
+            <!-- Program 5 -->
+  <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">
+    <!-- Slider Gambar -->
+      <div class="swiper gambar-program w-full h-40 rounded overflow-hidden">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="img/program/fullboard/BKKPRWDADI (12 of 338).jpg" alt="Training Motivasi 1" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/fullboard/view.jpg" alt="Training Motivasi 2" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/fullboard/STIESEMARANG-0839.jpg" alt="Training Motivasi 3" class="w-full h-40 object-cover">
+        </div>
+      </div>
+  </div>
+
+    <!-- Konten -->
+    <h3 class="text-xl font-semibold mt-4 text-blue-700"> Paket Fullboard</h3>
+    <p class="text-gray-600 mt-2">Fullboard</p>
+<a href="https://wa.me/6285786122607?text=Halo%20Kampung%20Surga%2C%20saya%20tertarik%20dan%20ingin%20bertanya..."
+   target="_blank"
+      class="inline-flex items-center px-4 py-2 mt-4 bg-yellow-400 text-black font-semibold rounded hover:bg-yellow-500 transition duration-300 shadow">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+          alt="WhatsApp" class="w-5 h-5 mr-2" />
+      Hubungi Kami
+    </a>
+  </div>
+           <!-- Program 6 -->
+  <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">
+    <!-- Slider Gambar -->
+      <div class="swiper gambar-program w-full h-40 rounded overflow-hidden">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="img/program/development/DEVELOPMENT PUF (1073 of 1125).jpg" alt="Training Motivasi 1" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/development/DEVELOPMENT PUF (117 of 1125).jpg" alt="Training Motivasi 2" class="w-full h-40 object-cover">
+        </div>
+        <div class="swiper-slide">
+          <img src="img/program/development/DEVELOPMENT PUF (896 of 1125).jpg" alt="Training Motivasi 3" class="w-full h-40 object-cover">
+        </div>
+      </div>
+  </div>
+
+    <!-- Konten -->
+    <h3 class="text-xl font-semibold mt-4 text-blue-700">Paket Development Program</h3>
+    <p class="text-gray-600 mt-2">Peningkatan kinerja karyawan, Outbound Experiental Learning.</p>
+ <a href="https://wa.me/6285786122607?text=Halo%20Kampung%20Surga%2C%20saya%20tertarik%20dan%20ingin%20bertanya..."
+   target="_blank"
+      class="inline-flex items-center px-4 py-2 mt-4 bg-yellow-400 text-black font-semibold rounded hover:bg-yellow-500 transition duration-300 shadow">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+          alt="WhatsApp" class="w-5 h-5 mr-2" />
+      Hubungi Kami
+    </a>
+  </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Galeri Section -->
+<section id="galeri" class="py-20 bg-green-50">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-blue-600 mb-6">Fasilitas </h2>
+    <p class="text-gray-600 mb-10">Meeting Room | Homestay | Makrab | Camping Ground | LCD Screen | Sound System | Firecamp | Swimming Pool | Barbeque Party | Fun Games/Outbound | Outbound Fun Game | High Rope</p>
+
+    <!-- Galeri Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 group">
+      <!-- Template Galeri -->
+      <template id="galeri-template">
+        <a href="" data-lightbox="kampung" data-title="" class="block overflow-hidden rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+          <img src="" alt="" class="w-full h-60 object-cover">
+        </a>
+      </template>
+
+      <!-- Galeri Dinamis -->
+      <div id="galeri-container" class="contents"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox2 (jika belum dimasukkan) -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+<!-- Galeri Dinamis Script -->
+<script>
+  const dataGaleri = [
+    {
+      title: "Alam 1",
+      thumb: "img/fasilitas/jogloatas.jpg",
+      full: "img/fasilitas/jogloatas.jpg"
+    },
+    {
+      title: "Meeting Room",
+      thumb: "img/fasilitas/camp.jpg",
+      full: "img/fasilitas/camp.jpg"
+    },
+    {
+      title: "Alam 1",
+      thumb: "img/fasilitas/kolam.jpg",
+      full: "img/fasilitas/kolam.jpg"
+    },
+    {
+      title: "Meeting Room",
+      thumb: "img/fasilitas/aula.jpg",
+      full: "img/fasilitas/aula.jpg"
+    },
+    {
+      title: "Fasilitas Edukasi",
+      thumb: "img/fasilitas/citilight.jpg",
+      full: "img/fasilitas/citilight.jpg"
+    },
+    {
+      title: "Pemandangan",
+      thumb: "img/fasilitas/apiunggun.jpg",
+      full: "img/fasilitas/apiunggun.jpg"
+    },
+   {
+      title: "Pemandangan",
+      thumb: "img/fasilitas/motivasi1.jpg",
+      full: "img/fasilitas/motivasi1.jpg"
+    },
+    {
+      title: "Fasilitas Edukasi",
+      thumb: "img/fasilitas/slide.jpg",
+      full: "img/fasilitas/slide.jpg"
+    },
+    {
+      title: "Pemandangan",
+      thumb: "img/fasilitas/outbound.jpg",
+      full: "img/fasilitas/outbound.jpg"
+    },
+    
+  ];
+
+  const container = document.getElementById('galeri-container');
+  const template = document.getElementById('galeri-template');
+
+  dataGaleri.forEach(item => {
+    const clone = template.content.cloneNode(true);
+    const link = clone.querySelector('a');
+    const img = clone.querySelector('img');
+
+    link.href = item.full;
+    link.setAttribute('data-title', item.title);
+    img.src = item.thumb;
+    img.alt = item.title;
+
+    container.appendChild(clone);
+  });
+</script>
+
+
+
+<!-- Berita Section -->
+<section id="berita" class="py-20 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-4">
+    <h2 class="text-3xl md:text-4xl font-bold text-blue-600 text-center mb-6">Berita & Artikel</h2>
+    <p class="text-gray-600 text-center mb-12">Informasi terkini seputar kegiatan dan edukasi Kampung Surga.</p>
+
+    <!-- Swiper -->
+    <div class="relative">
+      <div class="swiper berita-swiper">
+        <div class="swiper-wrapper">
+
+          <!-- Artikel 1 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+              <img src="img/berita/pandowo.jpg" alt="Berita 1" class="w-full h-48 object-cover rounded-t">
+              <div class="p-5">
+                <p class="text-sm text-gray-500 mb-1">20 Juni 2025</p>
+                <h3 class="text-xl font-semibold text-blue-700 mb-2">Development Program PT. Pandowo</h3>
+                <p class="text-gray-700 mb-4">PT Pandowo terus berkomitmen meningkatkan kualitas sumber daya manusia...</p>
+                <a href="berita1.html" target="_blank" class="text-yellow-500 hover:text-yellow-600 font-medium">Selengkapnya →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Artikel 2 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+              <img src="img/berita/dinsos.jpg" alt="Berita 2" class="w-full h-48 object-cover rounded-t">
+              <div class="p-5">
+                <p class="text-sm text-gray-500 mb-1">18 Juni 2025</p>
+                <h3 class="text-xl font-semibold text-blue-700 mb-2">Dinsos Gelar Program MONIK</h3>
+                <p class="text-gray-700 mb-4">Kampung Surga mengadakan pelatihan pertanian sehat dan ramah lingkungan...</p>
+                <a href="berita2.html" target="_blank" class="text-yellow-500 hover:text-yellow-600 font-medium">Selengkapnya →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Artikel 3 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+              <img src="img/berita/koperasi.jpg" alt="Berita 3" class="w-full h-48 object-cover rounded-t">
+              <div class="p-5">
+                <p class="text-sm text-gray-500 mb-1">15 Juni 2025</p>
+                <h3 class="text-xl font-semibold text-blue-700 mb-2">Rapat Pengembangan Kampung Digital</h3>
+                <p class="text-gray-700 mb-4">Diskusi antar tokoh desa dan pemuda untuk membangun sistem digitalisasi lokal...</p>
+                <a href="#" class="text-yellow-500 hover:text-yellow-600 font-medium">Selengkapnya →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Artikel 4 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+              <img src="img/berita/berita4.jpg" alt="Berita 4" class="w-full h-48 object-cover rounded-t">
+              <div class="p-5">
+                <p class="text-sm text-gray-500 mb-1">10 Juni 2025</p>
+                <h3 class="text-xl font-semibold text-blue-700 mb-2">Pelatihan Digital Marketing</h3>
+                <p class="text-gray-700 mb-4">Peserta diajarkan strategi pemasaran produk desa secara online...</p>
+                <a href="#" class="text-yellow-500 hover:text-yellow-600 font-medium">Selengkapnya →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Artikel 5 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+              <img src="img/berita/berita5.jpg" alt="Berita 5" class="w-full h-48 object-cover rounded-t">
+              <div class="p-5">
+                <p class="text-sm text-gray-500 mb-1">08 Juni 2025</p>
+                <h3 class="text-xl font-semibold text-blue-700 mb-2">Workshop Kerajinan Daur Ulang</h3>
+                <p class="text-gray-700 mb-4">Warga dilatih mengolah sampah menjadi barang bernilai ekonomi tinggi...</p>
+                <a href="#" class="text-yellow-500 hover:text-yellow-600 font-medium">Selengkapnya →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Artikel 6 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+              <img src="img/berita/berita6.jpg" alt="Berita 6" class="w-full h-48 object-cover rounded-t">
+              <div class="p-5">
+                <p class="text-sm text-gray-500 mb-1">05 Juni 2025</p>
+                <h3 class="text-xl font-semibold text-blue-700 mb-2">Kampung Surga dalam Festival Desa</h3>
+                <p class="text-gray-700 mb-4">Partisipasi Kampung Surga dalam memamerkan inovasi desa dalam event nasional...</p>
+                <a href="#" class="text-yellow-500 hover:text-yellow-600 font-medium">Selengkapnya →</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Tombol Navigasi -->
+        <div class="absolute inset-y-0 left-0 flex items-center">
+          <button class="berita-prev bg-yellow-500 text-white p-2 rounded-full hover:bg-yellow-600 shadow"></button>
+        </div>
+        <div class="absolute inset-y-0 right-0 flex items-center">
+          <button class="berita-next bg-yellow-500 text-white p-2 rounded-full hover:bg-yellow-600 shadow">></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section Career --> 
+<section id="career" class="py-20 bg-green-50">   
+  <div class="max-w-7xl mx-auto px-4 text-center">     
+    <h2 class="text-3xl md:text-4xl font-bold text-blue-600 mb-6">Karir Bersama Kami</h2>     
+    <p class="text-gray-600 mb-12">Bergabunglah dengan tim Kampung Surga dan wujudkan karir impian Anda dalam industri wisata dan pendidikan.</p>      
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">            
+      
+      <!-- Lowongan 1 -->   
+      <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">     
+        <!-- Icon atau Gambar Posisi -->       
+        <div class="w-full h-40 bg-gradient-to-br from-blue-400 to-blue-600 rounded overflow-hidden flex items-center justify-center mb-4">
+          <div class="text-center text-white">
+            <svg class="w-16 h-16 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/>
+            </svg>
+            <h4 class="font-semibold">Tour Guide</h4>
+          </div>
+        </div>
+        
+        <!-- Konten -->     
+        <h3 class="text-xl font-semibold text-blue-700">Pemandu Wisata</h3>     
+        <p class="text-gray-600 mt-2 mb-4">Mencari pemandu wisata berpengalaman untuk memandu tamu dalam berbagai aktivitas wisata edukasi dan outbound.</p>
+        
+        <!-- Requirements -->
+        <div class="text-left mb-4">
+          <h4 class="font-semibold text-gray-700 mb-2">Persyaratan:</h4>
+          <ul class="text-sm text-gray-600 space-y-1">
+            <li>• Pendidikan minimal SMA/SMK</li>
+            <li>• Komunikasi yang baik</li>
+            <li>• Berpengalaman di bidang wisata</li>
+            <li>• Mampu bekerja dalam tim</li>
+          </ul>
+        </div>
+        
+        <a href="#"       
+           
+           class="inline-flex items-center px-4 py-2 mt-4 bg-green-500 text-white font-semibold rounded hover:bg-green-600 transition duration-300 shadow">       
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"           
+               alt="WhatsApp" class="w-5 h-5 mr-2" />       
+          Lamar Sekarang     
+        </a>   
+      </div>          
+      
+      <!-- Lowongan 2 -->   
+      <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">     
+        <!-- Icon atau Gambar Posisi -->       
+        <div class="w-full h-40 bg-gradient-to-br from-green-400 to-green-600 rounded overflow-hidden flex items-center justify-center mb-4">
+          <div class="text-center text-white">
+            <svg class="w-16 h-16 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <h4 class="font-semibold">Event Coordinator</h4>
+          </div>
+        </div>
+        
+        <!-- Konten -->     
+        <h3 class="text-xl font-semibold text-blue-700">Koordinator Acara</h3>     
+        <p class="text-gray-600 mt-2 mb-4">Bertanggung jawab merencanakan, mengorganisir dan mengkoordinasi berbagai event outbound dan gathering di Kampung Surga.</p>
+        
+        <!-- Requirements -->
+        <div class="text-left mb-4">
+          <h4 class="font-semibold text-gray-700 mb-2">Persyaratan:</h4>
+          <ul class="text-sm text-gray-600 space-y-1">
+            <li>• S1 Management/Hospitality</li>
+            <li>• Pengalaman event organizer</li>
+            <li>• Leadership yang kuat</li>
+            <li>• Kreatif dan inovatif</li>
+          </ul>
+        </div>
+        
+        <a href="#"       
+              
+           class="inline-flex items-center px-4 py-2 mt-4 bg-green-500 text-white font-semibold rounded hover:bg-green-600 transition duration-300 shadow">       
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"           
+               alt="WhatsApp" class="w-5 h-5 mr-2" />       
+          Lamar Sekarang     
+        </a>   
+      </div>
+
+      <!-- Lowongan 3 -->   
+      <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">     
+        <!-- Icon atau Gambar Posisi -->       
+        <div class="w-full h-40 bg-gradient-to-br from-purple-400 to-purple-600 rounded overflow-hidden flex items-center justify-center mb-4">
+          <div class="text-center text-white">
+            <svg class="w-16 h-16 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+            </svg>
+            <h4 class="font-semibold">Marketing</h4>
+          </div>
+        </div>
+        
+        <!-- Konten -->     
+        <h3 class="text-xl font-semibold text-blue-700">Marketing Digital</h3>     
+        <p class="text-gray-600 mt-2 mb-4">Mengelola strategi pemasaran digital, social media, dan promosi untuk meningkatkan brand awareness Kampung Surga.</p>
+        
+        <!-- Requirements -->
+        <div class="text-left mb-4">
+          <h4 class="font-semibold text-gray-700 mb-2">Persyaratan:</h4>
+          <ul class="text-sm text-gray-600 space-y-1">
+            <li>• D3/S1 Marketing/Komunikasi</li>
+            <li>• Menguasai social media</li>
+            <li>• Kreatif dalam konten</li>
+            <li>• Familiar dengan tools digital</li>
+          </ul>
+        </div>
+        
+        <a href="#"       
+              
+           class="inline-flex items-center px-4 py-2 mt-4 bg-green-500 text-white font-semibold rounded hover:bg-green-600 transition duration-300 shadow">       
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"           
+               alt="WhatsApp" class="w-5 h-5 mr-2" />       
+          Lamar Sekarang     
+        </a>   
+      </div>
+
+      <!-- Lowongan 4 -->   
+      <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">     
+        <!-- Icon atau Gambar Posisi -->       
+        <div class="w-full h-40 bg-gradient-to-br from-orange-400 to-orange-600 rounded overflow-hidden flex items-center justify-center mb-4">
+          <div class="text-center text-white">
+            <svg class="w-16 h-16 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z" clip-rule="evenodd"/>
+              <path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z"/>
+            </svg>
+            <h4 class="font-semibold">Admin</h4>
+          </div>
+        </div>
+        
+        <!-- Konten -->     
+        <h3 class="text-xl font-semibold text-blue-700">Staff Administrasi</h3>     
+        <p class="text-gray-600 mt-2 mb-4">Menangani administrasi operasional, reservasi tamu, dan mendukung kelancaran operasional harian Kampung Surga.</p>
+        
+        <!-- Requirements -->
+        <div class="text-left mb-4">
+          <h4 class="font-semibold text-gray-700 mb-2">Persyaratan:</h4>
+          <ul class="text-sm text-gray-600 space-y-1">
+            <li>• Minimal SMA/SMK</li>
+            <li>• Menguasai MS Office</li>
+            <li>• Teliti dan terorganisir</li>
+            <li>• Komunikasi yang baik</li>
+          </ul>
+        </div>
+        
+        <a href="#"       
+                
+           class="inline-flex items-center px-4 py-2 mt-4 bg-green-500 text-white font-semibold rounded hover:bg-green-600 transition duration-300 shadow">       
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"           
+               alt="WhatsApp" class="w-5 h-5 mr-2" />       
+          Lamar Sekarang     
+        </a>   
+      </div>
+
+      <!-- Lowongan 5 -->   
+      <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">     
+        <!-- Icon atau Gambar Posisi -->       
+        <div class="w-full h-40 bg-gradient-to-br from-red-400 to-red-600 rounded overflow-hidden flex items-center justify-center mb-4">
+          <div class="text-center text-white">
+            <svg class="w-16 h-16 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M3 6a3 3 0 013-3h10a1 1 0 01.8 1.6L14.25 8l2.55 3.4A1 1 0 0116 13H6a1 1 0 00-1 1v3a1 1 0 11-2 0V6z" clip-rule="evenodd"/>
+            </svg>
+            <h4 class="font-semibold">Chef</h4>
+          </div>
+        </div>
+        
+        <!-- Konten -->     
+        <h3 class="text-xl font-semibold text-blue-700">Koki/Chef</h3>     
+        <p class="text-gray-600 mt-2 mb-4">Bertanggung jawab menyiapkan makanan untuk tamu dan acara, dengan spesialisasi masakan tradisional dan modern.</p>
+        
+        <!-- Requirements -->
+        <div class="text-left mb-4">
+          <h4 class="font-semibold text-gray-700 mb-2">Persyaratan:</h4>
+          <ul class="text-sm text-gray-600 space-y-1">
+            <li>• Pengalaman memasak minimal 2 tahun</li>
+            <li>• Menguasai masakan tradisional</li>
+            <li>• Kreatif dalam menu</li>
+            <li>• Bersertifikat keamanan makanan</li>
+          </ul>
+        </div>
+        
+        <a href="#"       
+              
+           class="inline-flex items-center px-4 py-2 mt-4 bg-green-500 text-white font-semibold rounded hover:bg-green-600 transition duration-300 shadow">       
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"           
+               alt="WhatsApp" class="w-5 h-5 mr-2" />       
+          Lamar Sekarang     
+        </a>   
+      </div>
+
+      <!-- Lowongan 6 -->   
+      <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition" data-aos="fade-up">     
+        <!-- Icon atau Gambar Posisi -->       
+        <div class="w-full h-40 bg-gradient-to-br from-teal-400 to-teal-600 rounded overflow-hidden flex items-center justify-center mb-4">
+          <div class="text-center text-white">
+            <svg class="w-16 h-16 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd"/>
+            </svg>
+            <h4 class="font-semibold">Maintenance</h4>
+          </div>
+        </div>
+        
+        <!-- Konten -->     
+        <h3 class="text-xl font-semibold text-blue-700">Teknisi Maintenance</h3>     
+        <p class="text-gray-600 mt-2 mb-4">Memelihara dan memperbaiki fasilitas, peralatan, dan infrastruktur di area Kampung Surga.</p>
+        
+        <!-- Requirements -->
+        <div class="text-left mb-4">
+          <h4 class="font-semibold text-gray-700 mb-2">Persyaratan:</h4>
+          <ul class="text-sm text-gray-600 space-y-1">
+            <li>• SMK Teknik/pengalaman setara</li>
+            <li>• Menguasai basic elektrik & plumbing</li>
+            <li>• Dapat bekerja dengan tools</li>
+            <li>• Fisik sehat dan kuat</li>
+          </ul>
+        </div>
+        
+        <a href="#"       
+               
+           class="inline-flex items-center px-4 py-2 mt-4 bg-green-500 text-white font-semibold rounded hover:bg-green-600 transition duration-300 shadow">       
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"           
+               alt="WhatsApp" class="w-5 h-5 mr-2" />       
+          Lamar Sekarang     
+        </a>   
+      </div>
+      
+    </div>
+
+    <!-- Info Tambahan -->
+    <div class="mt-12 bg-white rounded-lg p-8">
+      <h3 class="text-2xl font-bold text-blue-700 mb-4">Mengapa Bergabung dengan Kampung Surga?</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+        <div class="flex items-start">
+          <div class="bg-blue-500 rounded-full p-2 mr-4 mt-1">
+            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="font-semibold text-gray-800">Lingkungan Kerja Positif</h4>
+            <p class="text-gray-600 text-sm">Bekerja di lingkungan alam yang asri dengan tim yang supportif</p>
+          </div>
+        </div>
+        <div class="flex items-start">
+          <div class="bg-blue-500 rounded-full p-2 mr-4 mt-1">
+            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012-2v-1a2 2 0 012-2h1.945M15 13l-3-3 3-3M9 13l3-3-3-3"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="font-semibold text-gray-800">Pengembangan Karir</h4>
+            <p class="text-gray-600 text-sm">Kesempatan untuk berkembang dalam industri pariwisata</p>
+          </div>
+        </div>
+        <div class="flex items-start">
+          <div class="bg-blue-500 rounded-full p-2 mr-4 mt-1">
+            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="font-semibold text-gray-800">Benefit Menarik</h4>
+            <p class="text-gray-600 text-sm">Kompensasi kompetitif dengan berbagai tunjangan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>   
+</section>
+ 
+<!-- Section Owner -->
+<section id="owner" class="py-20 bg-gray-100">
+  <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center gap-8">
+    
+    <!-- Foto Owner -->
+    <div class="md:w-1/3 text-center" data-aos="fade-right">
+      <img src="img/darwito.jpg" alt="Owner" class="rounded-full w-60 h-60 mx-auto object-cover shadow-lg">
+      <h3 class="text-xl font-bold text-blue-700 mt-4">Dr. H. Darwito, S.E., M.M</h3>
+      <p class="text-gray-500">Penggagas Kampung Surga</p>
+    </div>
+
+    <!-- Bio & Kutipan -->
+    <div class="md:w-2/3" data-aos="fade-left">
+      <blockquote class="italic text-xl text-green-700 mb-6 border-l-4 border-green-400 pl-4">
+        "Kampung Surga bukan sekedar resort & wisata, tetapi menyuguhkan kiat hidup da alam surgawi. Lebih bahagia, penuh makna, kaya nilai untuk bekal jalani hidup lebih baik."
+      </blockquote>
+      <p class="text-gray-700 leading-relaxed">
+        Sebagai penggagas Kampung Surga, Dr. Darwito berkomitmen membangun desa berbasis digital, berbudaya, dan ramah lingkungan. 
+        Melalui sinergi dengan masyarakat, beliau mendorong pengembangan edukasi, pertanian organik, serta ekonomi kreatif agar kampung menjadi sumber daya masa depan.
+      </p>
+    </div>
+  </div>
+</section>
+<!-- Section Testimoni -->
+<section id="testimoni" class="py-20 bg-green-50">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-blue-700 mb-10">Apa Kata Mereka?</h2>
+
+    <!-- Swiper Container -->
+    <div class="relative">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+          <!-- Slide 1 -->
+          <div class="swiper-slide bg-white p-6 rounded-lg shadow-md">
+            <img src="img/team/1.jpg" alt="Ibu Ratna" class="w-16 h-16 mx-auto rounded-full mb-4">
+            <p class="italic text-gray-700 mb-4">"Kampung Surga luar biasa! Anak-anak kami belajar langsung dari alam dan senang sekali."</p>
+            <div class="flex justify-center text-yellow-400 mb-2">
+              ★ ★ ★ ★ ★
+            </div>
+            <h4 class="font-semibold text-blue-700">Ibu Ratna</h4>
+            <span class="text-sm text-gray-500">Guru SDN 1 Gubug</span>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="swiper-slide bg-white p-6 rounded-lg shadow-md">
+            <img src="img/team/2.jpg" alt="Pak Adi" class="w-16 h-16 mx-auto rounded-full mb-4">
+            <p class="italic text-gray-700 mb-4">"Fasilitas dan kegiatan edukatifnya lengkap, cocok untuk outing sekolah dan pelatihan tim."</p>
+            <div class="flex justify-center text-yellow-400 mb-2">
+              ★ ★ ★ ★ ☆
+            </div>
+            <h4 class="font-semibold text-blue-700">Pak Adi</h4>
+            <span class="text-sm text-gray-500">Pelatih Outbound</span>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="swiper-slide bg-white p-6 rounded-lg shadow-md">
+            <img src="img/team/3.jpg" alt="Bu Nur" class="w-16 h-16 mx-auto rounded-full mb-4">
+            <p class="italic text-gray-700 mb-4">"Kampung Surga menjadi contoh desa kreatif yang memadukan teknologi dan budaya."</p>
+            <div class="flex justify-center text-yellow-400 mb-2">
+              ★ ★ ★ ★ ★
+            </div>
+            <h4 class="font-semibold text-blue-700">Bu Nur</h4>
+            <span class="text-sm text-gray-500">Kepala Dinas Pariwisata</span>
+          </div>
+
+        </div>
+
+        <!-- Tombol Panah -->
+        <div class="swiper-button-next text-blue-700"></div>
+        <div class="swiper-button-prev text-blue-700"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section Kontak -->
+<section id="kontak" class="py-20 bg-gray-100">
+  <div class="max-w-6xl mx-auto px-4 md:flex md:gap-12 items-start">
+    
+    <!-- Form Kontak -->
+    <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+      <h2 class="text-3xl font-bold text-blue-700 mb-6">Hubungi Kami</h2>
+      <form action="https://formsubmit.io/send/oshie370@gmail.com" method="POST" class="space-y-4">
+        <input type="hidden" name="_redirect" value="https://kampungsurga.my.id/terkirim.html">
+        <input type="text" name="nama" placeholder="Nama Lengkap" required
+          class="w-full border border-gray-300 rounded px-4 py-3 focus:ring-2 focus:ring-yellow-400 focus:outline-none">
+        <input type="email" name="email" placeholder="Email Aktif" required
+          class="w-full border border-gray-300 rounded px-4 py-3 focus:ring-2 focus:ring-yellow-400 focus:outline-none">
+        <textarea name="pesan" rows="5" placeholder="Tulis pesan Anda..." required
+          class="w-full border border-gray-300 rounded px-4 py-3 focus:ring-2 focus:ring-yellow-400 focus:outline-none"></textarea>
+        <button type="submit"
+          class="bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-6 py-3 rounded transition w-full md:w-auto">Kirim Pesan</button>
+      </form>
+    </div>
+
+    <!-- Google Maps -->
+    <div class="md:w-1/2" data-aos="fade-left">
+      <h2 class="text-3xl font-bold text-blue-700 mb-6">Lokasi Kami</h2>
+      <div class="w-full h-72 rounded-lg shadow overflow-hidden">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.5537558480363!2d110.3895698!3d-7.2007613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7086dd56a3a0af%3A0xfd8496b9d6f9ec0a!2sOUTBOUND%20SEMARANG%20-%20Miniatur%20Kampung%20Surga%20-%20NMA%20TRAINING!5e0!3m2!1sen!2sid!4v1718124012345!5m2!1sen!2sid"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- Footer -->
+<footer class="bg-blue-800 text-white py-8">
+  <div class="max-w-6xl mx-auto px-4 md:flex md:justify-between md:items-start gap-12">
+
+    <!-- Logo & Deskripsi -->
+    <div class="mb-8 md:mb-0 md:w-1/3">
+      <h3 class="text-2xl font-bold text-yellow-300">Kampung Surga</h3>
+      <p class="mt-3 text-sm text-blue-100 leading-relaxed">
+        Ruang edukasi berbasis alam, budaya, dan teknologi yang memberdayakan desa dan komunitas.
+      </p>
+    </div>
+
+
+    <!-- Navigasi -->
+    <div class="mb-8 md:mb-0 md:w-1/3">
+      <h4 class="font-semibold mb-2 text-yellow-200">Menu Cepat</h4>
+      <ul class="text-sm text-blue-100 space-y-1">
+           <li><a href="landing-page.html" class="hover:text-yellow-400 transition">Home</a></li>
+            <li><a href="berita.html" class="hover:text-yellow-400 transition">Berita</a></li>
+            <li><a href="outbound.html" class="hover:text-yellow-400 transition">Outbound</a></li>
+            <li><a href="program.html" class="hover:text-yellow-400 transition">Paket & Harga</a></li>
+            <li><a href="career.html" class="hover:text-yellow-400 transition">Career</a></li>
+            <li><a href="kontak.html" class="hover:text-yellow-400 transition">Kontak</a></li>
+      </ul>
+    </div>
+    <!-- Kontak -->
+    <div class="md:w-1/3">
+      <h4 class="font-semibold mb-2 text-yellow-200">Kontak Kami</h4>
+      <p class="text-sm text-blue-100">
+        Jl. Saiman, Kali Kembar, Pakopen, Bandungan, Kabupaten Semarang, Jawa Tengah 50661<br>
+        Email: nmapower@gmail.com<br>
+        WA: <a href="https://wa.me/6285786122607" class="underline hover:text-yellow-300">085786122607</a>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="mt-8 text-center text-sm text-blue-200 border-t border-blue-700 pt-4">
+    &copy; 2025 Kampung Surga. All rights reserved.
+  </div>
+</footer>
+<!-- Tombol WhatsApp Mengambang Modern -->
+<a href="https://wa.me/6285786122607?text=Halo%20Kampung%20Surga%2C%20saya%20tertarik%20dan%20ingin%20bertanya..."
+   target="_blank"
+   aria-label="Chat WhatsApp"
+   class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-3 rounded-full shadow-lg flex items-center space-x-2 transition duration-300 ease-in-out animate-bounce hover:animate-none">
+
+  <!-- Ikon WhatsApp Kekinian -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 fill-current" viewBox="0 0 32 32">
+    <path d="M16.001 3C9.384 3 4 8.384 4 15c0 2.547.857 4.9 2.287 6.802L4 29l7.396-2.265A11.87 11.87 0 0 0 16.001 27c6.617 0 12-5.384 12-12S22.618 3 16.001 3zm.002 21a9.002 9.002 0 0 1-4.655-1.281l-.336-.195-4.335 1.328 1.36-4.243-.211-.346A9.025 9.025 0 0 1 7 15c0-4.97 4.032-9 9.001-9 4.968 0 9 4.03 9 9s-4.032 9-8.998 9zM20.4 18.992c-.305-.152-1.803-.89-2.083-.99-.279-.102-.482-.151-.684.151-.203.303-.785.988-.963 1.191-.177.203-.356.229-.66.076-.305-.152-1.29-.474-2.457-1.514-.908-.807-1.52-1.805-1.696-2.109-.178-.305-.02-.47.132-.621.135-.134.305-.356.457-.534.153-.178.204-.305.306-.508.101-.203.05-.381-.025-.534-.076-.153-.683-1.646-.937-2.262-.247-.594-.498-.515-.682-.524-.177-.009-.38-.01-.584-.01-.203 0-.534.076-.814.381s-1.07 1.045-1.07 2.545c0 1.5 1.096 2.949 1.247 3.152.152.203 2.158 3.296 5.228 4.618.73.314 1.298.5 1.742.639.731.232 1.397.2 1.922.121.586-.088 1.803-.734 2.057-1.443.254-.71.254-1.32.178-1.443-.075-.122-.28-.198-.585-.35z"/>
+  </svg>
+
+  <!-- Teks Tombol -->
+  <span class="font-medium hidden sm:inline">Chat Kami</span>
+</a>
+
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    effect: "fade", // Efek fade
+    fadeEffect: { crossFade: true },
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev"
+    },
+    slidesPerView: 1,
+    spaceBetween: 20
+  });
+</script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Inisialisasi Swiper -->
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    slidesPerView: 1,
+    spaceBetween: 20,
+    breakpoints: {
+      768: {
+        slidesPerView: 2
+      },
+      1024: {
+        slidesPerView: 2
+      }
+    }
+  });
+</script>
+
+<!-- Tambahkan sebelum </body> -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+<script>
+  const toggleBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+
+document.querySelectorAll('#mobile-menu a').forEach(link => {
+  link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+});
+</script>
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  var beritaSwiper = new Swiper('.berita-swiper', {
+    loop: true,
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: '.berita-next',
+      prevEl: '.berita-prev',
+    },
+    slidesPerView: 1,
+    spaceBetween: 30,
+    breakpoints: {
+      768: {
+        slidesPerView: 2
+      },
+      1024: {
+        slidesPerView: 3
+      }
+    }
+  });
+</script>
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  new Swiper('.gambar-program', {
+    loop: true,
+    autoplay: {
+      delay: 1200,
+    },
+    effect: 'fade',
+    fadeEffect: {
+      crossFade: true
+    },
+  });
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const images = document.querySelectorAll("img:not([loading])");
+    images.forEach(img => {
+      img.setAttribute("loading", "lazy");
+    });
+  });
+</script>
+
+<!-- Script Toggle -->
+<script>
+  const toggleBtn = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  toggleBtn.addEventListener("click", () => {
+    if (window.innerWidth >= 768) {
+      // Desktop: scroll ke atas
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      // Mobile: toggle menu
+      mobileMenu.classList.toggle("hidden");
+    }
+  });
+</script>
+
+</body>
+<script>
+  const toggleButton = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleButton.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+</html>

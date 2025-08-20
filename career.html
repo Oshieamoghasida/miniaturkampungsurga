@@ -1,0 +1,462 @@
+<head>
+  <meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+
+  
+  <!-- Title dan Favicon -->
+  <title>Kampung Surga - Harmoni Alam & Digital</title>
+  <link rel="icon" type="image/png" href="img/logos/logo-mks.png">
+
+  <!-- Meta Description -->
+  <meta name="description" content="Kampung Surga adalah ruang edukasi dan wisata berbasis alam, teknologi, dan budaya.">
+
+  <!-- Open Graph Meta (Facebook, WhatsApp, dll) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kampungsurga.my.id/">
+  <meta property="og:title" content="Kampung Surga - Harmoni Alam & Digital">
+  <meta property="og:description" content="Kampung Surga menyatukan alam, digital, dan edukasi dalam satu desa inspiratif.">
+  <meta property="og:image" content="https://kampungsurga.my.id/img/thumbnail.jpg">
+
+  <!-- Twitter Card Meta -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kampung Surga - Harmoni Alam & Digital">
+  <meta name="twitter:description" content="Ruang edukasi, wisata, dan pemberdayaan desa yang inspiratif.">
+  <meta name="twitter:image" content="https://kampungsurga.my.id/img/thumbnail.jpg">
+
+  <!-- CSS & Library -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- JavaScript Libraries -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+
+  <!-- Animasi Custom -->
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-fadeIn {
+      animation: fadeIn 1s ease-out both;
+    }
+  </style>
+  
+  <style>
+  nav ul li a {
+    color: white;
+    padding-bottom: 5px;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  nav ul li a.menu-berita-active {
+    border-bottom: 2px solid #FACC15; /* kuning */
+    font-weight: 700;
+    color: #FACC15;
+  }
+  nav ul li a:hover {
+    color: #FACC15;
+  }
+</style>
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full bg-blue-800 shadow-md z-50">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+
+    <!-- Logo dua -->
+    <a href="index.html" class="flex items-center space-x-3">
+      <img src="img/logos/logo-mks.png" alt="Logo MKS" class="h-8 md:h-10">
+      <img src="img/logos/logoooooooo.png" alt="Logo Kampung Surga" class="h-8 md:h-10">
+    </a>
+
+    <!-- Menu Desktop -->
+    <ul class="hidden md:flex space-x-6 font-medium text-white">
+      <li><a href="landing-page.html" class="hover:text-yellow-400 transition">Home</a></li>
+      <li><a href="berita.html" class="hover:text-yellow-400 transition">Berita</a></li>
+      <li><a href="outbound.html" class="hover:text-yellow-400 transition">Outbound</a></li>
+      <li><a href="penginapan.html" class="hover:text-yellow-400 transition">Penginapan</a></li> 
+      <li><a href="program.html" class="hover:text-yellow-400 transition">Paket & Harga</a></li>
+      <li><a href="career.html" class="border-b-2 border-yellow-400 font-bold text-yellow-400 transition">Career</a></li>
+      <li><a href="kontak.html" class="hover:text-yellow-400 transition">Kontak</a></li>
+    </ul>
+
+    <!-- Tombol Mobile -->
+    <div class="md:hidden">
+      <button id="menu-toggle" class="text-yellow-300 text-2xl focus:outline-none">☰</button>
+    </div>
+  </div>
+
+  <!-- Menu Mobile -->
+    <ul id="mobile-menu" class="hidden md:hidden flex-col space-y-2 bg-blue-800 px-4 py-4 text-white font-medium">
+      <li><a href="landing-page.html" class="hover:text-yellow-400 transition">Home</a></li>
+      <li><a href="berita.html" class="hover:text-yellow-400 transition">Berita</a></li>
+      <li><a href="outbound.html" class="hover:text-yellow-400 transition">Outbound</a></li>
+      <li><a href="penginapan.html" class="hover:text-yellow-400 transition">Penginapan</a></li>
+      <li><a href="program.html" class="hover:text-yellow-400 transition">Paket & Harga</a></li>
+      <li><a href="career.html" class="border-b-2 border-yellow-400 font-bold text-yellow-400 transition">Career</a></li>
+      <li><a href="kontak.html" class="hover:text-yellow-400 transition">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section: Beranda -->
+<section id="beranda"
+  class="relative w-screen h-screen bg-no-repeat bg-center bg-cover flex items-center justify-center text-white text-center"
+  style="background-image: url('img/map-image.JPG'); background-size: cover; background-position: center top;">
+
+  <!-- Overlay hitam transparan -->
+  <div class="absolute inset-0 bg-black bg-opacity-50 z-0"></div>
+
+  
+   <!-- Konten di atas gambar -->
+<div class="relative z-20 px-6 py-8 text-white text-center animate-fadeIn max-w-4xl mx-auto">
+  
+ <p class="text-lg sm:text-xl md:text-2xl mb-6 drop-shadow-md leading-relaxed">
+  <span class="font-medium">Career</span>
+</p>
+</section>
+
+<!-- Section Career -->
+<section id="career" class="py-20 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-blue-600 mb-6">
+      Karir Bersama Kami
+    </h2>
+    <p class="text-gray-600 mb-12">
+      Bergabunglah dengan tim Kampung Surga dan wujudkan karir impian Anda.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+     <!-- Lowongan 1 -->
+<div
+  class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition"
+  data-aos="fade-up"
+>
+  <!-- Icon atau Gambar Posisi -->
+  <div
+    class="w-full h-40 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded overflow-hidden flex items-center justify-center mb-4"
+  >
+    <div class="text-center text-white">
+      <svg
+        class="w-16 h-16 mx-auto mb-2"
+        fill="currentColor"
+        viewBox="0 0 20 20"
+      >
+        <path
+          d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-.293.707L15 9v5a3 3 0 01-6 0V9L4.293 6.707A1 1 0 014 6V4z"
+        />
+      </svg>
+      <h4 class="font-semibold">Cleaning Service</h4>
+    </div>
+  </div>
+
+  <!-- Konten -->
+  <h3 class="text-xl font-semibold text-yellow-700">Petugas Kebersihan</h3>
+  <p class="text-gray-600 mt-2 mb-4">
+    Dibutuhkan petugas kebersihan untuk menjaga kebersihan area wisata, fasilitas umum, dan ruang kegiatan agar tetap nyaman dan higienis bagi pengunjung.
+  </p>
+
+
+        <!-- Requirements -->
+        <div class="text-left mb-4">
+          <h4 class="font-semibold text-gray-700 mb-2">Persyaratan:</h4>
+          <ul class="text-sm text-gray-600 space-y-1">
+            <li>• Pendidikan minimal SMA/SMK</li>
+            <li>• Komunikasi yang baik</li>
+            <li></li>
+            <li>• Mampu bekerja dalam tim</li>
+          </ul>
+        </div>
+
+    <a
+  href="https://forms.gle/ASVWr8sMFaGJMDdw6"
+  target="_blank"
+  class="inline-flex items-center px-4 py-2 mt-4 bg-yellow-500 text-white font-semibold rounded hover:bg-yellow-600 transition duration-300 shadow"
+>
+  Lamar Sekarang
+</a>
+</div>
+</div>
+
+
+    <!-- Info Tambahan -->
+    <div class="mt-12 bg-blue-50 rounded-lg p-8">
+      <h3 class="text-2xl font-bold text-blue-700 mb-4">
+        Mengapa Bergabung dengan Kampung Surga?
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+        <div class="flex items-start">
+          <div class="bg-blue-500 rounded-full p-2 mr-4 mt-1">
+            <svg
+              class="w-5 h-5 text-white"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <h4 class="font-semibold text-gray-800">
+              Lingkungan Kerja Positif
+            </h4>
+            <p class="text-gray-600 text-sm">
+              Bekerja di lingkungan alam yang asri dengan tim yang supportif
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start">
+          <div class="bg-blue-500 rounded-full p-2 mr-4 mt-1">
+            <svg
+              class="w-5 h-5 text-white"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012-2v-1a2 2 0 012-2h1.945M15 13l-3-3 3-3M9 13l3-3-3-3"
+              />
+            </svg>
+          </div>
+          <div>
+            <h4 class="font-semibold text-gray-800">Pengembangan Karir</h4>
+            <p class="text-gray-600 text-sm">
+              Kesempatan untuk berkembang dalam industri pariwisata
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start">
+          <div class="bg-blue-500 rounded-full p-2 mr-4 mt-1">
+            <svg
+              class="w-5 h-5 text-white"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                clip-rule="evenodd"
+              />
+            </svg>
+          </div>
+          <div>
+            <h4 class="font-semibold text-gray-800">Benefit Menarik</h4>
+            <p class="text-gray-600 text-sm">
+              Kompensasi kompetitif dengan berbagai tunjangan
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Footer -->
+<footer class="bg-blue-800 text-white py-8 ">
+  <div class="max-w-6xl mx-auto px-4 md:flex md:justify-between md:items-start gap-12">
+
+    <!-- Logo & Deskripsi -->
+    <div class="mb-8 md:mb-0 md:w-1/3">
+      <h3 class="text-2xl font-bold text-yellow-300">Kampung Surga</h3>
+      <p class="mt-3 text-sm text-blue-100 leading-relaxed">
+        Ruang edukasi berbasis alam, budaya, dan teknologi yang memberdayakan desa dan komunitas.
+      </p>
+    </div>
+
+
+    <!-- Navigasi -->
+    <div class="mb-8 md:mb-0 md:w-1/3">
+      <h4 class="font-semibold mb-2 text-yellow-200">Menu Cepat</h4>
+      <ul class="text-sm text-blue-100 space-y-1">
+           <li><a href="landing-page.html" class="hover:text-yellow-400 transition">Home</a></li>
+            <li><a href="berita.html" class="hover:text-yellow-400 transition">Berita</a></li>
+            <li><a href="outbound.html" class="hover:text-yellow-400 transition">Outbound</a></li>
+            <li><a href="penginapan.html" class="hover:text-yellow-400 transition">Penginapan</a></li>
+            <li><a href="program.html" class="hover:text-yellow-400 transition">Paket & Harga</a></li>
+            <li><a href="career.html" class="border-b-2 border-yellow-400 font-bold text-yellow-400 transition">Career</a></li>
+            <li><a href="kontak.html" class="hover:text-yellow-400 transition">Kontak</a></li>
+      </ul>
+    </div>
+    <!-- Kontak -->
+    <div class="md:w-1/3">
+      <h4 class="font-semibold mb-2 text-yellow-200">Kontak Kami</h4>
+ <p class="text-sm text-blue-100">
+        Jl. Saiman, Kali Kembar, Pakopen, Bandungan, Kabupaten Semarang, Jawa Tengah 50661<br>
+        Email: nmapower@gmail.com<br>
+        WA: <a href="https://wa.me/6285786122607" class="underline hover:text-yellow-300">085786122607</a>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="mt-8 text-center text-sm text-blue-200 border-t border-blue-700 pt-4">
+    &copy; 2025 Kampung Surga. All rights reserved.
+  </div>
+</footer>
+
+
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    effect: "fade", // Efek fade
+    fadeEffect: { crossFade: true },
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev"
+    },
+    slidesPerView: 1,
+    spaceBetween: 20
+  });
+</script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Inisialisasi Swiper -->
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    slidesPerView: 1,
+    spaceBetween: 20,
+    breakpoints: {
+      768: {
+        slidesPerView: 2
+      },
+      1024: {
+        slidesPerView: 2
+      }
+    }
+  });
+</script>
+
+<!-- Tambahkan sebelum </body> -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+<script>
+  const toggleBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+
+document.querySelectorAll('#mobile-menu a').forEach(link => {
+  link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+});
+</script>
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  var beritaSwiper = new Swiper('.berita-swiper', {
+    loop: true,
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: '.berita-next',
+      prevEl: '.berita-prev',
+    },
+    slidesPerView: 1,
+    spaceBetween: 30,
+    breakpoints: {
+      768: {
+        slidesPerView: 2
+      },
+      1024: {
+        slidesPerView: 3
+      }
+    }
+  });
+</script>
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  new Swiper('.gambar-program', {
+    loop: true,
+    autoplay: {
+      delay: 1200,
+    },
+    effect: 'fade',
+    fadeEffect: {
+      crossFade: true
+    },
+  });
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const images = document.querySelectorAll("img:not([loading])");
+    images.forEach(img => {
+      img.setAttribute("loading", "lazy");
+    });
+  });
+</script>
+
+<!-- Script Toggle -->
+<script>
+  const toggleBtn = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  toggleBtn.addEventListener("click", () => {
+    if (window.innerWidth >= 768) {
+      // Desktop: scroll ke atas
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      // Mobile: toggle menu
+      mobileMenu.classList.toggle("hidden");
+    }
+  });
+</script>
+
+</body>
+<script>
+  const toggleButton = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleButton.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+</html>

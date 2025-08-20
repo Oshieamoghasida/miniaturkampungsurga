@@ -1,0 +1,591 @@
+<head>
+  <meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+
+  
+  <!-- Title dan Favicon -->
+  <title>Kampung Surga - Harmoni Alam & Digital</title>
+  <link rel="icon" type="image/png" href="img/logos/logo-mks.png">
+
+  <!-- Meta Description -->
+  <meta name="description" content="Kampung Surga adalah ruang edukasi dan wisata berbasis alam, teknologi, dan budaya.">
+
+  <!-- Open Graph Meta (Facebook, WhatsApp, dll) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kampungsurga.my.id/">
+  <meta property="og:title" content="Kampung Surga - Harmoni Alam & Digital">
+  <meta property="og:description" content="Kampung Surga menyatukan alam, digital, dan edukasi dalam satu desa inspiratif.">
+  <meta property="og:image" content="https://kampungsurga.my.id/img/thumbnail.jpg">
+
+  <!-- Twitter Card Meta -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kampung Surga - Harmoni Alam & Digital">
+  <meta name="twitter:description" content="Ruang edukasi, wisata, dan pemberdayaan desa yang inspiratif.">
+  <meta name="twitter:image" content="https://kampungsurga.my.id/img/thumbnail.jpg">
+
+  <!-- CSS & Library -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- JavaScript Libraries -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+
+  <!-- Animasi Custom -->
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-fadeIn {
+      animation: fadeIn 1s ease-out both;
+    }
+  </style>
+  
+  <style>
+  nav ul li a {
+    color: white;
+    padding-bottom: 5px;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  nav ul li a.menu-berita-active {
+    border-bottom: 2px solid #FACC15; /* kuning */
+    font-weight: 700;
+    color: #FACC15;
+  }
+  nav ul li a:hover {
+    color: #FACC15;
+  }
+</style>
+  <style>
+    /* Efek transisi untuk gambar */
+    .img-hover-effect {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .img-hover-effect:hover {
+      transform: scale(1.05) translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+  </style>
+
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full bg-blue-800 shadow-md z-50">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+
+    <!-- Logo dua -->
+    <a href="index.html" class="flex items-center space-x-3">
+      <img src="img/logos/logo-mks.png" alt="Logo MKS" class="h-8 md:h-10">
+      <img src="img/logos/logoooooooo.png" alt="Logo Kampung Surga" class="h-8 md:h-10">
+    </a>
+
+    <!-- Menu Desktop -->
+    <ul class="hidden md:flex space-x-6 font-medium text-white">
+      <li><a href="landing-page.html" class="hover:text-yellow-400 transition">Home</a></li>
+      <li><a href="berita.html" class="hover:text-yellow-400 transition">Berita</a></li>
+      <li><a href="outbound.html" class="border-b-2 border-yellow-400 font-bold text-yellow-400 transition">Outbound</a></li>
+     <li><a href="penginapan.html" class="hover:text-yellow-400 transition">Penginapan</a></li>
+      <li><a href="program.html" class="hover:text-yellow-400 transition">Paket & Harga</a></li>
+      <li><a href="career.html" class="hover:text-yellow-400 transition">Career</a></li>
+      <li><a href="kontak.html" class="hover:text-yellow-400 transition">Kontak</a></li>
+    </ul>
+
+    <!-- Tombol Mobile -->
+    <div class="md:hidden">
+      <button id="menu-toggle" class="text-yellow-300 text-2xl focus:outline-none">☰</button>
+    </div>
+  </div>
+
+  <!-- Menu Mobile -->
+    <ul id="mobile-menu" class="hidden md:hidden flex-col space-y-2 bg-blue-800 px-4 py-4 text-white font-medium">
+      <li><a href="landing-page.html" class="hover:text-yellow-400 transition">Home</a></li>
+      <li><a href="berita.html" class="hover:text-yellow-400 transition">Berita</a></li>
+      <li><a href="outbound.html" class="border-b-2 border-yellow-400 font-bold text-yellow-400 transition">Outbound</a></li>
+     <li><a href="penginapan.html" class="hover:text-yellow-400 transition">Penginapan</a></li>
+      <li><a href="program.html" class="hover:text-yellow-400 transition">Paket & Harga</a></li>
+      <li><a href="career.html" class="hover:text-yellow-400 transition">Career</a></li>
+      <li><a href="kontak.html" class="hover:text-yellow-400 transition">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section Dinamis -->
+<section id="beranda"
+         class="relative h-screen flex items-center justify-center text-center text-white bg-cover bg-center transition-all duration-700"
+         style="background-image: url('img/jeep.jpg');"
+         data-bg="img/jeep.jpg">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+  <!-- Konten -->
+  <div class="z-10 px-4 animate-fadeIn">
+    <h1 class="mb-4 drop-shadow-lg">
+  <img src="img/MKS-OUTBOUND.png" alt="Miniatur Kampung Surga" class="h-20 md:h-24 mx-auto drop-shadow-lg">
+</h1>
+
+    <p class="text-xl md:text-2xl mb-6 drop-shadow-md">Kolaborasi Kampung Surga dan NMA TRAINING untuk memberikan Outbound yang akan membuat tim anda menjadi lebih fresh, powerful dan lebih bersemangat lagi</p>
+   <a href="https://wa.me/6285225144567?text=Halo%20Kampung%20Surga%2C%20saya%20tertarik..."
+  class="bg-yellow-400 text-black font-semibold px-6 py-3 rounded-full hover:bg-yellow-500 transition shadow-lg inline-flex items-center space-x-2">
+
+
+  <!-- Logo WhatsApp -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M12.04 0C5.39 0 0 5.27 0 11.77c0 2.08.55 4.04 1.59 5.8L0 24l6.44-1.69a12.3 12.3 0 0 0 5.6 1.42c6.66 0 12.04-5.27 12.04-11.77S18.7 0 12.04 0zm0 21.47a10.1 10.1 0 0 1-5.15-1.41l-.37-.22-3.82 1 .99-3.63-.24-.38a9.76 9.76 0 0 1-1.52-5.26c0-5.37 4.42-9.74 9.83-9.74 5.43 0 9.85 4.37 9.85 9.74 0 5.37-4.42 9.74-9.85 9.74zm5.59-7.34c-.3-.15-1.78-.88-2.06-.98-.27-.1-.47-.15-.66.15s-.76.98-.94 1.19c-.17.2-.35.22-.64.07a8.1 8.1 0 0 1-2.38-1.47 8.73 8.73 0 0 1-1.63-2.02c-.17-.29-.02-.45.13-.6.14-.14.3-.35.44-.53.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.66-1.58-.91-2.15-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37s-1.04 1.02-1.04 2.48c0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.1 4.5.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.08-.13-.28-.2-.59-.34z"/>
+  </svg>
+
+  <!-- Teks -->
+  <span>Hubungi Kami</span>
+</a>
+
+  </div>
+</section>
+
+
+<!-- Section Profil Dinamis -->
+<section id="profil" class="py-10 bg-blue-800">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 
+      class="text-2xl md:text-3xl text-white font-bold mb-4"
+      data-aos="fade-up"
+      data-aos-delay="100"
+    >
+      Program customable, fasilitator berpengalaman, lokasi alami yang indah, kegiatan menyenangkan & menantang, memiliki lebih dari 100.000 Alumni
+    </h2>
+    <h3 
+      class="text-lg md:text-xl text-white font-medium"
+      data-aos="fade-up"
+      data-aos-delay="300"
+    >
+      Segera hubungi kami sekarang!
+    </h3>
+  </div>
+</section>
+
+<body class="bg-gray-100">
+
+
+      <!-- Section Program -->
+<section id="program" class="py-20 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-blue-600 mb-6">
+      Kenapa Outbound di Kampung Surga
+    </h2>
+
+    <!-- Grid 3 Kolom x 2 Baris -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+  <!-- Gambar 1 -->
+  <div class="group bg-white shadow-lg rounded-2xl overflow-hidden transition transform duration-300 hover:shadow-2xl hover:-translate-y-1" data-aos="fade-up">
+    <img src="img/outbound/Basic-Outbound-1536x1536.png" alt="Outbound 1"
+         class="w-full h-auto object-contain transform transition duration-300 group-hover:scale-105">
+  </div>
+
+  <!-- Gambar 2 -->
+  <div class="group bg-white shadow-lg rounded-2xl overflow-hidden transition transform duration-300 hover:shadow-2xl hover:-translate-y-1" data-aos="fade-up" data-aos-delay="100">
+    <img src="img/outbound/Jeep-Challenge-1536x1536.png" alt="Outbound 2"
+         class="w-full h-auto object-contain transform transition duration-300 group-hover:scale-105">
+  </div>
+
+  <!-- Gambar 3 -->
+  <div class="group bg-white shadow-lg rounded-2xl overflow-hidden transition transform duration-300 hover:shadow-2xl hover:-translate-y-1" data-aos="fade-up" data-aos-delay="200">
+    <img src="img/outbound/Outbound-MKS-02-1536x1536.jpg" alt="Outbound 3"
+         class="w-full h-auto object-contain transform transition duration-300 group-hover:scale-105">
+  </div>
+
+  <!-- Gambar 4 -->
+  <div class="group bg-white shadow-lg rounded-2xl overflow-hidden transition transform duration-300 hover:shadow-2xl hover:-translate-y-1" data-aos="fade-up" data-aos-delay="300">
+    <img src="img/outbound/Family-Gathering-1536x1536.png" alt="Outbound 4"
+         class="w-full h-auto object-contain transform transition duration-300 group-hover:scale-105">
+  </div>
+
+  <!-- Gambar 5 -->
+  <div class="group bg-white shadow-lg rounded-2xl overflow-hidden transition transform duration-300 hover:shadow-2xl hover:-translate-y-1" data-aos="fade-up" data-aos-delay="400">
+    <img src="img/outbound/Rafting-Beginner-1536x1536.png" alt="Outbound 5"
+         class="w-full h-auto object-contain transform transition duration-300 group-hover:scale-105">
+  </div>
+
+  <!-- Gambar 6 -->
+  <div class="group bg-white shadow-lg rounded-2xl overflow-hidden transition transform duration-300 hover:shadow-2xl hover:-translate-y-1" data-aos="fade-up" data-aos-delay="500">
+    <img src="img/outbound/Archery-1536x1536.png" alt="Outbound 6"
+         class="w-full h-auto object-contain transform transition duration-300 group-hover:scale-105">
+  </div>
+</div>
+</section>
+<!-- Galeri Section -->
+<section id="galeri" class="py-20 bg-green-50">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-blue-600 mb-6">Kegiatan </h2>
+    
+    <!-- Galeri Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 group">
+      <!-- Template Galeri -->
+      <template id="galeri-template">
+        <a href="" data-lightbox="kampung" data-title="" class="block overflow-hidden rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+          <img src="" alt="" class="w-full h-60 object-cover">
+        </a>
+      </template>
+
+      <!-- Galeri Dinamis -->
+      <div id="galeri-container" class="contents"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox2 (jika belum dimasukkan) -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+<!-- Galeri Dinamis Script -->
+<script>
+  const dataGaleri = [
+    {
+      title: "Alam 1",
+      thumb: "img/outbound/kegiatan/1.jpg",
+      full: "img/outbound/kegiatan/1.jpg"
+    },
+    {
+      title: "Meeting Room",
+      thumb: "img/outbound/kegiatan/2.jpg",
+      full: "img/outbound/kegiatan/2.jpg"
+    },
+    {
+      title: "Alam 1",
+      thumb: "img/outbound/kegiatan/3.jpg",
+      full: "img/outbound/kegiatan/3.jpg"
+    },
+    {
+      title: "Meeting Room",
+      thumb: "img/outbound/kegiatan/4.jpg",
+      full: "img/outbound/kegiatan/4.jpg"
+    },
+    {
+      title: "Fasilitas Edukasi",
+      thumb: "img/outbound/kegiatan/5.jpg",
+      full: "img/outbound/kegiatan/5.jpg"
+    },
+    {
+      title: "Pemandangan",
+      thumb: "img/outbound/kegiatan/6.jpg",
+      full: "img/outbounf/kegiatan/6.jpg"
+    },
+   {
+      title: "Pemandangan",
+      thumb: "img/outbound/kegiatan/7.jpg",
+      full: "img/outbound/kegiatan/7.jpg"
+    },
+    {
+      title: "Fasilitas Edukasi",
+      thumb: "img/outbound/kegiatan/8.jpg",
+      full: "img/outbound/kegiatan/8.jpg"
+    },
+    {
+      title: "Pemandangan",
+      thumb: "img/outbound/kegiatan/9.jpeg",
+      full: "img/outbound/kegiatan/9.jpeg"
+    },
+    
+  ];
+
+  const container = document.getElementById('galeri-container');
+  const template = document.getElementById('galeri-template');
+
+  dataGaleri.forEach(item => {
+    const clone = template.content.cloneNode(true);
+    const link = clone.querySelector('a');
+    const img = clone.querySelector('img');
+
+    link.href = item.full;
+    link.setAttribute('data-title', item.title);
+    img.src = item.thumb;
+    img.alt = item.title;
+
+    container.appendChild(clone);
+  });
+</script>
+
+
+
+ 
+
+<!-- Section Kontak -->
+<section id="kontak" class="py-20 bg-gray-100">
+  <div class="max-w-6xl mx-auto px-4 md:flex md:gap-12 items-start">
+    
+    <!-- Form Kontak -->
+    <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+      <h2 class="text-3xl font-bold text-blue-700 mb-6">Hubungi Kami</h2>
+      <form action="https://formsubmit.io/send/oshie370@gmail.com" method="POST" class="space-y-4">
+        <input type="hidden" name="_redirect" value="https://kampungsurga.my.id/terkirim.html">
+        <input type="text" name="nama" placeholder="Nama Lengkap" required
+          class="w-full border border-gray-300 rounded px-4 py-3 focus:ring-2 focus:ring-yellow-400 focus:outline-none">
+        <input type="email" name="email" placeholder="Email Aktif" required
+          class="w-full border border-gray-300 rounded px-4 py-3 focus:ring-2 focus:ring-yellow-400 focus:outline-none">
+        <textarea name="pesan" rows="5" placeholder="Tulis pesan Anda..." required
+          class="w-full border border-gray-300 rounded px-4 py-3 focus:ring-2 focus:ring-yellow-400 focus:outline-none"></textarea>
+        <button type="submit"
+          class="bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-6 py-3 rounded transition w-full md:w-auto">Kirim Pesan</button>
+      </form>
+    </div>
+
+    <!-- Google Maps -->
+    <div class="md:w-1/2" data-aos="fade-left">
+      <h2 class="text-3xl font-bold text-blue-700 mb-6">Lokasi Kami</h2>
+      <div class="w-full h-72 rounded-lg shadow overflow-hidden">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.5537558480363!2d110.3895698!3d-7.2007613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7086dd56a3a0af%3A0xfd8496b9d6f9ec0a!2sOUTBOUND%20SEMARANG%20-%20Miniatur%20Kampung%20Surga%20-%20NMA%20TRAINING!5e0!3m2!1sen!2sid!4v1718124012345!5m2!1sen!2sid"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- Footer -->
+<footer class="bg-blue-800 text-white py-8">
+  <div class="max-w-6xl mx-auto px-4 md:flex md:justify-between md:items-start gap-12">
+
+    <!-- Logo & Deskripsi -->
+    <div class="mb-8 md:mb-0 md:w-1/3">
+      <h3 class="text-2xl font-bold text-yellow-300">Kampung Surga</h3>
+      <p class="mt-3 text-sm text-blue-100 leading-relaxed">
+        Ruang edukasi berbasis alam, budaya, dan teknologi yang memberdayakan desa dan komunitas.
+      </p>
+    </div>
+
+
+    <!-- Navigasi -->
+    <div class="mb-8 md:mb-0 md:w-1/3">
+      <h4 class="font-semibold mb-2 text-yellow-200">Menu Cepat</h4>
+      <ul class="text-sm text-blue-100 space-y-1">
+           <li><a href="landing-page.html" class="hover:text-yellow-400 transition">Home</a></li>
+            <li><a href="berita.html" class="hover:text-yellow-400 transition">Berita</a></li>
+            <li><a href="outbound.html" class="border-b-2 border-yellow-400 font-bold text-yellow-400 transition">Outbound</a></li>
+            <li><a href="penginapan.html" class="hover:text-yellow-400 transition">Penginapan</a></li>
+            <li><a href="program.html" class="hover:text-yellow-400 transition">Paket & Harga</a></li>
+            <li><a href="career.html" class="hover:text-yellow-400 transition">Career</a></li>
+            <li><a href="kontak.html" class="hover:text-yellow-400 transition">Kontak</a></li>
+      </ul>
+    </div>
+    <!-- Kontak -->
+    <div class="md:w-1/3">
+      <h4 class="font-semibold mb-2 text-yellow-200">Kontak Kami</h4>
+       <p class="text-sm text-blue-100">
+        Jl. Saiman, Kali Kembar, Pakopen, Bandungan, Kabupaten Semarang, Jawa Tengah 50661<br>
+        Email: nmapower@gmail.com<br>
+        WA: <a href="https://wa.me/6285786122607" class="underline hover:text-yellow-300">085786122607</a>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="mt-8 text-center text-sm text-blue-200 border-t border-blue-700 pt-4">
+    &copy; 2025 Kampung Surga. All rights reserved.
+  </div>
+</footer>
+<!-- Tombol WhatsApp Mengambang Modern -->
+<a href="https://wa.me/6285786122607?text=Halo%20Kampung%20Surga%2C%20saya%20tertarik%20dan%20ingin%20bertanya..."
+   target="_blank"
+   aria-label="Chat WhatsApp"
+   class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-3 rounded-full shadow-lg flex items-center space-x-2 transition duration-300 ease-in-out animate-bounce hover:animate-none">
+
+  <!-- Ikon WhatsApp Kekinian -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 fill-current" viewBox="0 0 32 32">
+    <path d="M16.001 3C9.384 3 4 8.384 4 15c0 2.547.857 4.9 2.287 6.802L4 29l7.396-2.265A11.87 11.87 0 0 0 16.001 27c6.617 0 12-5.384 12-12S22.618 3 16.001 3zm.002 21a9.002 9.002 0 0 1-4.655-1.281l-.336-.195-4.335 1.328 1.36-4.243-.211-.346A9.025 9.025 0 0 1 7 15c0-4.97 4.032-9 9.001-9 4.968 0 9 4.03 9 9s-4.032 9-8.998 9zM20.4 18.992c-.305-.152-1.803-.89-2.083-.99-.279-.102-.482-.151-.684.151-.203.303-.785.988-.963 1.191-.177.203-.356.229-.66.076-.305-.152-1.29-.474-2.457-1.514-.908-.807-1.52-1.805-1.696-2.109-.178-.305-.02-.47.132-.621.135-.134.305-.356.457-.534.153-.178.204-.305.306-.508.101-.203.05-.381-.025-.534-.076-.153-.683-1.646-.937-2.262-.247-.594-.498-.515-.682-.524-.177-.009-.38-.01-.584-.01-.203 0-.534.076-.814.381s-1.07 1.045-1.07 2.545c0 1.5 1.096 2.949 1.247 3.152.152.203 2.158 3.296 5.228 4.618.73.314 1.298.5 1.742.639.731.232 1.397.2 1.922.121.586-.088 1.803-.734 2.057-1.443.254-.71.254-1.32.178-1.443-.075-.122-.28-.198-.585-.35z"/>
+  </svg>
+
+  <!-- Teks Tombol -->
+  <span class="font-medium hidden sm:inline">Chat Kami</span>
+</a>
+
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    effect: "fade", // Efek fade
+    fadeEffect: { crossFade: true },
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev"
+    },
+    slidesPerView: 1,
+    spaceBetween: 20
+  });
+</script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Inisialisasi Swiper -->
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    slidesPerView: 1,
+    spaceBetween: 20,
+    breakpoints: {
+      768: {
+        slidesPerView: 2
+      },
+      1024: {
+        slidesPerView: 2
+      }
+    }
+  });
+</script>
+
+<!-- Tambahkan sebelum </body> -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+<script>
+  const toggleBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+
+document.querySelectorAll('#mobile-menu a').forEach(link => {
+  link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+});
+</script>
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  var beritaSwiper = new Swiper('.berita-swiper', {
+    loop: true,
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: '.berita-next',
+      prevEl: '.berita-prev',
+    },
+    slidesPerView: 1,
+    spaceBetween: 30,
+    breakpoints: {
+      768: {
+        slidesPerView: 2
+      },
+      1024: {
+        slidesPerView: 3
+      }
+    }
+  });
+</script>
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  new Swiper('.gambar-program', {
+    loop: true,
+    autoplay: {
+      delay: 1200,
+    },
+    effect: 'fade',
+    fadeEffect: {
+      crossFade: true
+    },
+  });
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const images = document.querySelectorAll("img:not([loading])");
+    images.forEach(img => {
+      img.setAttribute("loading", "lazy");
+    });
+  });
+</script>
+
+<!-- Script Toggle -->
+<script>
+  const toggleBtn = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  toggleBtn.addEventListener("click", () => {
+    if (window.innerWidth >= 768) {
+      // Desktop: scroll ke atas
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      // Mobile: toggle menu
+      mobileMenu.classList.toggle("hidden");
+    }
+  });
+</script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  // Swiper Init
+  const swiper = new Swiper('.gambar-program', {
+    loop: true,
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+  });
+
+  // AOS Init
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+
+</body>
+<script>
+  const toggleButton = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleButton.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+</html>
